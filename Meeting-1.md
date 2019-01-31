@@ -12,4 +12,5 @@ Yanis :
           - illegalMove()
 
 Jay : 
+the other stuff
   
